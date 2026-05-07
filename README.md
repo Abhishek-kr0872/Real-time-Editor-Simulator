@@ -1,1 +1,2 @@
 # Real-time-Editor-Simulator
+Developed a Real-Time Editor Simulator using HTML, CSS, JavaScript, and Docker to provide a live code editing and preview environment. The application allows users to write and execute code in real time with an interactive UI and isolated containerized setup. Docker was used to simplify deployment, ensure consistent runtime environments, and improve scalability across different systems.
